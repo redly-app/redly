@@ -34,8 +34,7 @@
       "name": "Dmytro Nikolaienko",
       "jobTitle": "Founder",
       "description": "Product designer and founder of Redly.",
-      "worksFor": { "@id": "https://redly.app/#org" },
-      "sameAs": ["https://github.com/brutal-design"]
+      "worksFor": { "@id": "https://redly.app/#org" }
     },
     {
       "@type": "SoftwareApplication",
