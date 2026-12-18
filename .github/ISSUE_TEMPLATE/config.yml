@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Help with Redly
+    url: https://redly.app/support
+    about: For account, billing or product questions, write to support@redly.app instead of opening an issue.

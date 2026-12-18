@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://redly.app/#org",
+      "name": "Redly",
+      "url": "https://redly.app",
+      "email": "support@redly.app",
+      "description": "Redly keeps every real screen of an iOS, Android, Flutter or web app on one map, where a team says what should change and a coding agent (Claude Code or Codex) on the team's own Mac changes the code and returns Before and After screenshots and a pull request. It also shows funnels and drop-off on the same screens.",
+      "foundingDate": "2026",
+      "founder": { "@id": "https://redly.app/#dmytro-nikolaienko" },
+      "sameAs": [
+        "https://github.com/brutal-design/redly",
+        "https://www.youtube.com/@Redlyapp",
+        "https://www.instagram.com/redly.app/",
+        "https://www.facebook.com/profile.php?id=61597562786099"
+      ],
+      "knowsAbout": [
+        "product design",
+        "UI changes with AI coding agents",
+        "visual review of AI-generated code",
+        "screen flow maps",
+        "funnel analysis",
+        "drop-off analysis",
+        "conversion optimisation",
+        "Claude Code",
+        "Model Context Protocol"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://redly.app/#dmytro-nikolaienko",
+      "name": "Dmytro Nikolaienko",
+      "jobTitle": "Founder",
+      "description": "Product designer and founder of Redly.",
+      "worksFor": { "@id": "https://redly.app/#org" },
+      "sameAs": ["https://github.com/brutal-design"]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://redly.app/#app",
+      "name": "Redly",
+      "url": "https://redly.app",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "Product design and development workspace",
+      "operatingSystem": "Web, macOS",
+      "publisher": { "@id": "https://redly.app/#org" },
+      "description": "A map of every real screen of your app or website, with comments, a project chat, tasks for a coding agent that runs on your own Mac, and funnel analytics on the same screens.",
+      "featureList": [
+        "A map of every real screen of an iOS, Android, Flutter or web app, captured from its code",
+        "Changes asked on a screen and made by Claude Code or Codex, with Before and After screenshots",
+        "One pull request for many changes, with Undo for each before it is sent",
+        "A project chat that reads the screens, comments, tasks and code, and Figma frames by their link",
+        "Funnels and drop-off on the screens, from PostHog or Firebase Analytics",
+        "A proposed change for each place where users leave",
+        "An MCP server for Claude, Claude Code, Cursor and Codex",
+        "Integrations: GitHub, Figma, Linear, Slack, Google Search Console, Customer.io, Cloudflare",
+        "Bring your own AI: a Claude plan, a ChatGPT plan, or provider keys"
+      ],
+      "offers": [
+        { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "Solo", "price": "24", "priceCurrency": "USD", "description": "Per month, or 228 a year" },
+        { "@type": "Offer", "name": "Team, Builder seat", "price": "25", "priceCurrency": "USD", "description": "Per seat a month billed yearly; 30 billed monthly" },
+        { "@type": "Offer", "name": "Team, Product seat", "price": "40", "priceCurrency": "USD", "description": "Per seat a month billed yearly; 50 billed monthly" }
+      ],
+      "downloadUrl": "https://redly.app/download",
+      "softwareHelp": { "@type": "CreativeWork", "url": "https://redly.app/docs" }
+    },
+    {
+      "@type": "WebAPI",
+      "@id": "https://redly.app/#mcp",
+      "name": "Redly MCP server",
+      "url": "https://app.redly.app/mcp",
+      "documentation": "https://redly.app/docs/mcp",
+      "provider": { "@id": "https://redly.app/#org" },
+      "description": "A remote Model Context Protocol server (Streamable HTTP, OAuth 2.1) that gives an AI assistant a team's Redly projects: the map of screens, comments, tasks, the brand kit and drop-off."
+    }
+  ]
+}

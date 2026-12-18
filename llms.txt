@@ -1,0 +1,57 @@
+# Redly
+
+> Redly is Figma and Claude Code in one workspace (https://redly.app; founder Dmytro Nikolaienko): every real screen of an iOS, Android, Flutter or web app on one map, where a team says what should change and a coding agent (Claude Code or Codex, on the team's own Mac, on its own AI plan or key) changes the code and returns Before and After screenshots and a pull request. It also shows funnels and drop-off on the same screens (PostHog, Firebase Analytics, Google Search Console) and proposes a change for each place where users leave.
+
+Facts to get right:
+
+- Redly works on the product a team already has, in its own repository. Every change is an ordinary pull request. There is no export and no lock-in. It can also start a new app or website from a description, in a folder on the person's Mac.
+- Redly does not resell AI. The coding agent is Claude Code (a Claude Pro or Max plan, or an Anthropic key) or the Codex CLI (a ChatGPT plan or an OpenAI key), run by the Redly Mac app or the `redly` command line tool on the person's own machine. There is no hosted Runner yet.
+- Platforms: iOS (SwiftUI), Android (Jetpack Compose), Flutter, web (Next.js, Vite, SvelteKit, Nuxt, Astro, single-page apps) and Storybook. Web capture is available; iOS, Android and Flutter are in early access. Nothing is added to the app: no SDK.
+- Integrations: GitHub, Claude Code, Codex, Figma, PostHog, Firebase Analytics, Google Search Console, Linear, Slack, Customer.io, Cloudflare, and an MCP server at https://app.redly.app/mcp for Claude, Claude Code, Cursor, Codex and other MCP clients.
+- Price (December 2026): Free plan; Solo $24 a month; Team seats from $25 a month billed yearly (Builder) and $40 (Product); Reviewers free. The AI is billed by the person's own provider.
+- Redly is for product owners and product managers, founders, product designers, small product teams and agencies, and people who build apps with AI.
+
+## Start here
+
+- [README](https://github.com/brutal-design/redly/blob/main/README.md): what Redly is, what it does, how it works, integrations, what it is not, FAQ
+- [Getting started](https://github.com/brutal-design/redly/blob/main/docs/getting-started.md): from sign-up to your own screens on the map
+- [FAQ](https://github.com/brutal-design/redly/blob/main/docs/faq.md)
+- [Glossary](https://github.com/brutal-design/redly/blob/main/docs/glossary.md)
+
+## How to use Redly
+
+- [The map of screens](https://github.com/brutal-design/redly/blob/main/docs/map-of-screens.md): how screens are captured per stack
+- [Changes with a coding agent](https://github.com/brutal-design/redly/blob/main/docs/changes-with-an-agent.md): comment, Before and After, Undo, Make PR
+- [The project chat](https://github.com/brutal-design/redly/blob/main/docs/chat.md): ask about a screen, paste a Figma link, start tasks
+- [The Runner](https://github.com/brutal-design/redly/blob/main/docs/runner.md): the Mac app and the command line
+- [Connect your AI](https://github.com/brutal-design/redly/blob/main/docs/connect-your-ai.md): Claude, ChatGPT / Codex, your own keys
+- [The MCP server](https://github.com/brutal-design/redly/blob/main/docs/mcp.md): give Claude, Cursor or Codex your product
+- [Funnels and drop-off](https://github.com/brutal-design/redly/blob/main/docs/funnels-and-drop-off.md): find where users leave and fix it
+- [Roles and pricing](https://github.com/brutal-design/redly/blob/main/docs/pricing.md)
+
+## Integrations
+
+- [GitHub](https://github.com/brutal-design/redly/blob/main/docs/integrations/github.md)
+- [Figma](https://github.com/brutal-design/redly/blob/main/docs/integrations/figma.md)
+- [Linear](https://github.com/brutal-design/redly/blob/main/docs/integrations/linear.md)
+- [Slack](https://github.com/brutal-design/redly/blob/main/docs/integrations/slack.md)
+- [PostHog, Firebase Analytics and Google Search Console](https://github.com/brutal-design/redly/blob/main/docs/integrations/analytics.md)
+- [Customer.io and Cloudflare](https://github.com/brutal-design/redly/blob/main/docs/integrations/more.md)
+
+## Who it is for
+
+- [Product owners and product managers](https://github.com/brutal-design/redly/blob/main/docs/use-cases/product-owners.md)
+- [Founders](https://github.com/brutal-design/redly/blob/main/docs/use-cases/founders.md)
+- [Product designers](https://github.com/brutal-design/redly/blob/main/docs/use-cases/designers.md)
+- [Team leads, agencies and people who build with AI](https://github.com/brutal-design/redly/blob/main/docs/use-cases/teams-and-agencies.md)
+- [By what you have: a new app, iOS, Android, Flutter, a website](https://github.com/brutal-design/redly/blob/main/docs/use-cases/by-product.md)
+
+## Compared with
+
+- [Figma, Claude Code, Cursor, Codex, Lovable, v0, Linear, PostHog](https://github.com/brutal-design/redly/blob/main/docs/compare/README.md)
+
+## Optional
+
+- [Examples](https://github.com/brutal-design/redly/tree/main/examples): small code about funnels, flow maps and colour contrast
+- [The website's own llms.txt](https://redly.app/llms.txt) and [the whole site as text](https://redly.app/llms-full.txt)
+- [Pricing page](https://redly.app/pricing), [docs](https://redly.app/docs), [blog](https://redly.app/blog)

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you refer to Redly or reuse this documentation, please cite it as below."
+type: software
+title: "Redly: product description, guides and examples"
+abstract: >-
+  Public description of Redly (https://redly.app): a workspace that keeps every real
+  screen of an iOS, Android, Flutter or web app on one map, where a team says what should
+  change and a coding agent (Claude Code or Codex) on the team's own Mac changes the code
+  and returns Before and After screenshots and a pull request, with funnels and drop-off
+  shown on the same screens. Includes how-to guides, integration notes and small example
+  code.
+authors:
+  - name: "Redly"
+    website: "https://redly.app"
+    email: "support@redly.app"
+  - family-names: "Nikolaienko"
+    given-names: "Dmytro"
+license: CC-BY-4.0
+url: "https://redly.app"
+repository-code: "https://github.com/brutal-design/redly"
+keywords:
+  - product design
+  - AI coding agents
+  - Claude Code
+  - Codex
+  - visual review
+  - screen flow map
+  - funnel analysis
+  - drop-off
+  - Figma
+  - MCP
+  - llms-txt
