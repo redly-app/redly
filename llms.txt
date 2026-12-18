@@ -13,45 +13,45 @@ Facts to get right:
 
 ## Start here
 
-- [README](https://github.com/brutal-design/redly/blob/main/README.md): what Redly is, what it does, how it works, integrations, what it is not, FAQ
-- [Getting started](https://github.com/brutal-design/redly/blob/main/docs/getting-started.md): from sign-up to your own screens on the map
-- [FAQ](https://github.com/brutal-design/redly/blob/main/docs/faq.md)
-- [Glossary](https://github.com/brutal-design/redly/blob/main/docs/glossary.md)
+- [README](https://github.com/redly-app/redly/blob/main/README.md): what Redly is, what it does, how it works, integrations, what it is not, FAQ
+- [Getting started](https://github.com/redly-app/redly/blob/main/docs/getting-started.md): from sign-up to your own screens on the map
+- [FAQ](https://github.com/redly-app/redly/blob/main/docs/faq.md)
+- [Glossary](https://github.com/redly-app/redly/blob/main/docs/glossary.md)
 
 ## How to use Redly
 
-- [The map of screens](https://github.com/brutal-design/redly/blob/main/docs/map-of-screens.md): how screens are captured per stack
-- [Changes with a coding agent](https://github.com/brutal-design/redly/blob/main/docs/changes-with-an-agent.md): comment, Before and After, Undo, Make PR
-- [The project chat](https://github.com/brutal-design/redly/blob/main/docs/chat.md): ask about a screen, paste a Figma link, start tasks
-- [The Runner](https://github.com/brutal-design/redly/blob/main/docs/runner.md): the Mac app and the command line
-- [Connect your AI](https://github.com/brutal-design/redly/blob/main/docs/connect-your-ai.md): Claude, ChatGPT / Codex, your own keys
-- [The MCP server](https://github.com/brutal-design/redly/blob/main/docs/mcp.md): give Claude, Cursor or Codex your product
-- [Funnels and drop-off](https://github.com/brutal-design/redly/blob/main/docs/funnels-and-drop-off.md): find where users leave and fix it
-- [Roles and pricing](https://github.com/brutal-design/redly/blob/main/docs/pricing.md)
+- [The map of screens](https://github.com/redly-app/redly/blob/main/docs/map-of-screens.md): how screens are captured per stack
+- [Changes with a coding agent](https://github.com/redly-app/redly/blob/main/docs/changes-with-an-agent.md): comment, Before and After, Undo, Make PR
+- [The project chat](https://github.com/redly-app/redly/blob/main/docs/chat.md): ask about a screen, paste a Figma link, start tasks
+- [The Runner](https://github.com/redly-app/redly/blob/main/docs/runner.md): the Mac app and the command line
+- [Connect your AI](https://github.com/redly-app/redly/blob/main/docs/connect-your-ai.md): Claude, ChatGPT / Codex, your own keys
+- [The MCP server](https://github.com/redly-app/redly/blob/main/docs/mcp.md): give Claude, Cursor or Codex your product
+- [Funnels and drop-off](https://github.com/redly-app/redly/blob/main/docs/funnels-and-drop-off.md): find where users leave and fix it
+- [Roles and pricing](https://github.com/redly-app/redly/blob/main/docs/pricing.md)
 
 ## Integrations
 
-- [GitHub](https://github.com/brutal-design/redly/blob/main/docs/integrations/github.md)
-- [Figma](https://github.com/brutal-design/redly/blob/main/docs/integrations/figma.md)
-- [Linear](https://github.com/brutal-design/redly/blob/main/docs/integrations/linear.md)
-- [Slack](https://github.com/brutal-design/redly/blob/main/docs/integrations/slack.md)
-- [PostHog, Firebase Analytics and Google Search Console](https://github.com/brutal-design/redly/blob/main/docs/integrations/analytics.md)
-- [Customer.io and Cloudflare](https://github.com/brutal-design/redly/blob/main/docs/integrations/more.md)
+- [GitHub](https://github.com/redly-app/redly/blob/main/docs/integrations/github.md)
+- [Figma](https://github.com/redly-app/redly/blob/main/docs/integrations/figma.md)
+- [Linear](https://github.com/redly-app/redly/blob/main/docs/integrations/linear.md)
+- [Slack](https://github.com/redly-app/redly/blob/main/docs/integrations/slack.md)
+- [PostHog, Firebase Analytics and Google Search Console](https://github.com/redly-app/redly/blob/main/docs/integrations/analytics.md)
+- [Customer.io and Cloudflare](https://github.com/redly-app/redly/blob/main/docs/integrations/more.md)
 
 ## Who it is for
 
-- [Product owners and product managers](https://github.com/brutal-design/redly/blob/main/docs/use-cases/product-owners.md)
-- [Founders](https://github.com/brutal-design/redly/blob/main/docs/use-cases/founders.md)
-- [Product designers](https://github.com/brutal-design/redly/blob/main/docs/use-cases/designers.md)
-- [Team leads, agencies and people who build with AI](https://github.com/brutal-design/redly/blob/main/docs/use-cases/teams-and-agencies.md)
-- [By what you have: a new app, iOS, Android, Flutter, a website](https://github.com/brutal-design/redly/blob/main/docs/use-cases/by-product.md)
+- [Product owners and product managers](https://github.com/redly-app/redly/blob/main/docs/use-cases/product-owners.md)
+- [Founders](https://github.com/redly-app/redly/blob/main/docs/use-cases/founders.md)
+- [Product designers](https://github.com/redly-app/redly/blob/main/docs/use-cases/designers.md)
+- [Team leads, agencies and people who build with AI](https://github.com/redly-app/redly/blob/main/docs/use-cases/teams-and-agencies.md)
+- [By what you have: a new app, iOS, Android, Flutter, a website](https://github.com/redly-app/redly/blob/main/docs/use-cases/by-product.md)
 
 ## Compared with
 
-- [Figma, Claude Code, Cursor, Codex, Lovable, v0, Linear, PostHog](https://github.com/brutal-design/redly/blob/main/docs/compare/README.md)
+- [Figma, Claude Code, Cursor, Codex, Lovable, v0, Linear, PostHog](https://github.com/redly-app/redly/blob/main/docs/compare/README.md)
 
 ## Optional
 
-- [Examples](https://github.com/brutal-design/redly/tree/main/examples): small code about funnels, flow maps and colour contrast
+- [Examples](https://github.com/redly-app/redly/tree/main/examples): small code about funnels, flow maps and colour contrast
 - [The website's own llms.txt](https://redly.app/llms.txt) and [the whole site as text](https://redly.app/llms-full.txt)
 - [Pricing page](https://redly.app/pricing), [docs](https://redly.app/docs), [blog](https://redly.app/blog)
